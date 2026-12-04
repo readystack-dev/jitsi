@@ -1,6 +1,6 @@
-image_manifest_digest=sha256:04d02de6b1053d9aa756da0619825564d28c4eb7543bb1f0c228f263be679418
-config_digest=sha256:77e12b2109bde61827bbecebbc80e6e1ee4ba1eac89584b963b83088e0fe4dd5
-tag=readystack/jitsi:stable-11248-CE-ubuntu24.04-r10
+image_manifest_digest=sha256:4706a705cfab12dad711af4b1b9c8e78c0ee0a39bb817898d98727f772b0f7a8
+config_digest=sha256:91b3d7b29110d9de35effa4790858156f0f9c9e2bd22291dd57583632fd8cbc0
+tag=readystack/jitsi:stable-11248-CE-ubuntu24.04-r11
 probe_port=8080
 probe_path=/
 probe_timeout=180

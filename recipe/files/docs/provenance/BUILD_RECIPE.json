@@ -1,20 +1,20 @@
 {
   "schema": "kitforge.build_recipe.v1",
   "slug": "jitsi",
-  "image": "readystack/jitsi:stable-11248-CE-ubuntu24.04-r10",
+  "image": "readystack/jitsi:stable-11248-CE-ubuntu24.04-r11",
   "build_method": "source-rebuild-node",
   "source": {
     "repo": "https://github.com/jitsi/jitsi-meet",
     "ref": "stable/jitsi-meet_11248",
     "commit": "f765042bf280cbd7dcd4a9bbdb63b09e9e4d3259",
-    "source_date_epoch": 1796190733,
-    "source_date_epoch_provenance": "the time release stable-11248-CE-ubuntu24.04-r10 was cut (2026-12-02T05:52:13Z), by scripts/retarget.py --rev-bump: ReadyStack dates an image by when its release was packaged (owner 2026-11-10), recorded here once and used by every rebuild of the release; it builds upstream commit f765042bf280, dated 2026-09-10T22:52:13Z (source.commit_epoch).",
+    "source_date_epoch": 1796335230,
+    "source_date_epoch_provenance": "the time release stable-11248-CE-ubuntu24.04-r11 was cut (2026-12-03T22:00:30Z), by scripts/rerelease-agenda.py: ReadyStack dates an image by when its release was packaged (owner 2026-11-10), recorded here once and used by every rebuild of the release; it builds upstream commit f765042bf280, dated 2026-09-10T22:52:13Z (source.commit_epoch).",
     "retarget_tag_pattern": "stable/jitsi-meet_(\\d+)",
     "node_version": "24",
     "node_dist": {
       "version": "24.23.0",
       "sha256": "87245483164e626bcc267117435d5642609c53df37a26cc51d9545cc9956b49a",
-      "_note": "The official nodejs.org build node-v24.22.2-linux-x64.tar.gz, nodejs.org's newest 24.x on 2026-11-02 (released 2026-10-27), moved from 24.22.1 by scripts/node-pin.py --write on 2026-11-02; its sha256 is the one https://nodejs.org/dist/v24.22.2/SHASUMS256.txt lists (read by node-pin.py; the detached-signature check recorded here before was for 24.22.1's SHASUMS256.txt, on 2026-10-22, and was not repeated). jitsi-meet's package.json engines: node >=24.0.0, npm >=11.0.0. Dockerfile.vendor checks the download against both the published SHASUMS256.txt and this pin and installs it into the ubuntu:24.04 builder; with runtime_node false it is NOT installed into the runtime image."
+      "_note": "The official nodejs.org build node-v24.23.0-linux-x64.tar.gz; its sha256 is the one https://nodejs.org/dist/v24.23.0/SHASUMS256.txt lists (checked against that file on 2026-12-03). It moved from 24.22.2 with a re-release revision; the reason is recorded in _pin_reasons."
     },
     "runtime_node": false,
     "_runtime_node_note": "Node only builds the frontend: `make source-package` turns the React/TypeScript app into static files (webpack bundles, css, wasm, models) and the runtime serves them with Ubuntu's nginx. gen_dockerfile's Node renderer then leaves Node out of the runtime entirely (no nodedist stage, no node, npm or node_modules in the image); app_copies copies webroot/ only. Builder == runtime distro == ubuntu:24.04 (the node_dist rule), so no Debian image is used anywhere in the build.",
