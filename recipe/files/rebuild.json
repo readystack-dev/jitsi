@@ -1,9 +1,9 @@
 {
   "bases": [
     {
-      "digest": "sha256:b7521181b30c566b297c6b60a0a59124213353c05552c67c76285ffef2866486",
-      "layout": "bases/ubuntu_24.04_261d8cb462e9.oci",
-      "ref": "ubuntu:24.04@sha256:261d8cb462e9e7dba34577fd5e443220b1d9cc650157958bbab4523a5c5124e2"
+      "digest": "sha256:2cdbdced2e493da98397988c0b9d4da21e8d4e4294a9bda51ee17d2df95e246a",
+      "layout": "bases/ubuntu_24.04_71ce974fca84.oci",
+      "ref": "ubuntu:24.04@sha256:71ce974fca8456629225ce15108a7d8907a5a24da3afc1d45936d043dbf0d8eb"
     }
   ],
   "engine": {
@@ -16,8 +16,8 @@
     "context": ".",
     "dockerfile": "Dockerfile.offline.pinned",
     "mtime_policy": "clamp",
-    "source_date_epoch": 1796335230,
-    "tree_hash": "sha256:c9d287fd00f5c0855e5162f8096b9820b9eb5d6f12baac071d5cdfdb0dbf74fb"
+    "source_date_epoch": 1797444058,
+    "tree_hash": "sha256:039c6505ad4441ca77ae9216f289673dc6dee00e05c826f982f5c95a86245a7f"
   },
   "probe": {
     "http_path": "/",
@@ -26,8 +26,8 @@
   },
   "schema": "readystack-rebuild-bundle/v0.1",
   "subject": {
-    "config_digest": "sha256:91b3d7b29110d9de35effa4790858156f0f9c9e2bd22291dd57583632fd8cbc0",
-    "image_manifest_digest": "sha256:4706a705cfab12dad711af4b1b9c8e78c0ee0a39bb817898d98727f772b0f7a8",
-    "name": "docker.io/readystack/jitsi:stable-11248-CE-ubuntu24.04-r11"
+    "config_digest": "sha256:62a3cb00621df92a341311c32b90c82146079ce4d493f87279982e37bb3275d0",
+    "image_manifest_digest": "sha256:0535ebd66d1651e1129065bb650ec718bcb955dfc0f9ce822a7b602dfe37d05b",
+    "name": "docker.io/readystack/jitsi:stable-11248-CE-ubuntu24.04-r12"
   }
 }

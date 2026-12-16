@@ -16,24 +16,24 @@
       "reason": "CVE-2026-103111, CVE-2026-86145, CVE-2026-89156, CVE-2026-89157 \u2026: libpcre2-8-0 10.42-4ubuntu2.1 -> 10.42-4ubuntu2.2"
     },
     {
-      "min_version": "2.39-0ubuntu8.12",
+      "min_version": "2.39-0ubuntu8.13",
       "package": "libc-bin",
-      "reason": "CVE-2026-18374, CVE-2026-84243, CVE-2026-8674, CVE-2026-86805 \u2026: libc-bin 2.39-0ubuntu8.9 -> 2.39-0ubuntu8.12"
+      "reason": "CVE-2026-100290, CVE-2026-115819, CVE-2026-121758, CVE-2026-124024 \u2026: libc-bin 2.39-0ubuntu8.12 -> 2.39-0ubuntu8.13"
     },
     {
-      "min_version": "2.39-0ubuntu8.12",
+      "min_version": "2.39-0ubuntu8.13",
       "package": "libc6",
-      "reason": "CVE-2026-18374, CVE-2026-84243, CVE-2026-8674, CVE-2026-86805 \u2026: libc6 2.39-0ubuntu8.9 -> 2.39-0ubuntu8.12"
+      "reason": "CVE-2026-100290, CVE-2026-115819, CVE-2026-121758, CVE-2026-124024 \u2026: libc6 2.39-0ubuntu8.12 -> 2.39-0ubuntu8.13"
     },
     {
-      "min_version": "1.24.0-2ubuntu7.20",
+      "min_version": "1.24.0-2ubuntu7.23",
       "package": "nginx",
-      "reason": "UBUNTU-CVE-2026-113425, UBUNTU-CVE-2026-118899, UBUNTU-CVE-2026-123007, UBUNTU-CVE-2026-123633 \u2026: nginx 1.24.0-2ubuntu7.19 -> 1.24.0-2ubuntu7.20"
+      "reason": "CVE-2026-132779, CVE-2026-137663, CVE-2026-141128, CVE-2026-141132 \u2026: nginx 1.24.0-2ubuntu7.21 -> 1.24.0-2ubuntu7.23"
     },
     {
-      "min_version": "1.24.0-2ubuntu7.20",
+      "min_version": "1.24.0-2ubuntu7.23",
       "package": "nginx-common",
-      "reason": "UBUNTU-CVE-2026-113425, UBUNTU-CVE-2026-118899, UBUNTU-CVE-2026-123007, UBUNTU-CVE-2026-123633 \u2026: nginx-common 1.24.0-2ubuntu7.19 -> 1.24.0-2ubuntu7.20"
+      "reason": "CVE-2026-132779, CVE-2026-137663, CVE-2026-141128, CVE-2026-141132 \u2026: nginx-common 1.24.0-2ubuntu7.21 -> 1.24.0-2ubuntu7.23"
     },
     {
       "min_version": "0.10.6-2ubuntu0.6",
@@ -74,15 +74,45 @@
       "min_version": "3.0.13-0ubuntu3.18",
       "package": "openssl",
       "reason": "USN-9466-1: openssl 3.0.13-0ubuntu3.17 -> 3.0.13-0ubuntu3.18"
+    },
+    {
+      "min_version": "5.38.2-3.2ubuntu0.8",
+      "package": "perl-base",
+      "reason": "USN-9806-1: perl-base 5.38.2-3.2ubuntu0.7 -> 5.38.2-3.2ubuntu0.8"
+    },
+    {
+      "min_version": "14.2.0-4ubuntu2~24.04.2",
+      "package": "gcc-14-base",
+      "reason": "CVE-2026-102010: gcc-14-base 14.2.0-4ubuntu2~24.04.1 -> 14.2.0-4ubuntu2~24.04.2"
+    },
+    {
+      "min_version": "14.2.0-4ubuntu2~24.04.2",
+      "package": "libgcc-s1",
+      "reason": "CVE-2026-102010: libgcc-s1 14.2.0-4ubuntu2~24.04.1 -> 14.2.0-4ubuntu2~24.04.2"
+    },
+    {
+      "min_version": "14.2.0-4ubuntu2~24.04.2",
+      "package": "libstdc++6",
+      "reason": "CVE-2026-102010: libstdc++6 14.2.0-4ubuntu2~24.04.1 -> 14.2.0-4ubuntu2~24.04.2"
+    },
+    {
+      "min_version": "1.35+dfsg-3ubuntu0.5",
+      "package": "tar",
+      "reason": "CVE-2026-18477, CVE-2026-18508: tar 1.35+dfsg-3ubuntu0.4 -> 1.35+dfsg-3ubuntu0.5"
+    },
+    {
+      "min_version": "1.5.5+dfsg2-2ubuntu0.1",
+      "package": "libzstd1",
+      "reason": "CVE-2026-124851: libzstd1 1.5.5+dfsg2-2build1.1 -> 1.5.5+dfsg2-2ubuntu0.1"
     }
   ],
   "build_method": "source-rebuild-node",
-  "chain_id": 1457,
+  "chain_id": 1650,
   "dep_bumps": [],
   "expected_residuals": [],
   "images": [
     {
-      "digest": "sha256:261d8cb462e9e7dba34577fd5e443220b1d9cc650157958bbab4523a5c5124e2",
+      "digest": "sha256:71ce974fca8456629225ce15108a7d8907a5a24da3afc1d45936d043dbf0d8eb",
       "ref": "ubuntu:24.04",
       "role": "base"
     }
@@ -118,8 +148,8 @@
       "bzip2"
     ],
     "node_dist": {
-      "sha256": "87245483164e626bcc267117435d5642609c53df37a26cc51d9545cc9956b49a",
-      "version": "24.23.0"
+      "sha256": "dde10a3a9dc4b3a942ecd0aef322dd9ed3ad869eebe7988cfba8101efd6ea937",
+      "version": "24.24.0"
     },
     "node_version": "24",
     "package_manager": "npm",
@@ -128,9 +158,9 @@
     "repo": "https://github.com/jitsi/jitsi-meet",
     "retarget_tag_pattern": "stable/jitsi-meet_(\\d+)",
     "runtime_node": false,
-    "source_date_epoch": 1796335230,
+    "source_date_epoch": 1797444058,
     "source_date_epoch_basis": "release-cut",
-    "source_date_epoch_provenance": "the time release stable-11248-CE-ubuntu24.04-r11 was cut (2026-12-03T22:00:30Z), by scripts/rerelease-agenda.py: ReadyStack dates an image by when its release was packaged (owner 2026-11-10), recorded here once and used by every rebuild of the release; it builds upstream commit f765042bf280, dated 2026-09-10T22:52:13Z (source.commit_epoch)."
+    "source_date_epoch_provenance": "the time release stable-11248-CE-ubuntu24.04-r12 was cut (2026-12-16T18:00:58Z), by scripts/rerelease-agenda.py: ReadyStack dates an image by when its release was packaged (owner 2026-11-10), recorded here once and used by every rebuild of the release; it builds upstream commit f765042bf280, dated 2026-09-10T22:52:13Z (source.commit_epoch)."
   },
   "version": "stable-11248"
 }
