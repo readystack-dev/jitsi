@@ -2,17 +2,15 @@
 
 **Stable, Open-source Releases, Automated** · [readystack.dev](https://readystack.dev)
 
-[![Docker Hub](https://img.shields.io/badge/Docker%20Hub-readystack%2Fjitsi-2496ED?logo=docker&logoColor=white)](https://hub.docker.com/r/readystack/jitsi) [![Docker pulls](https://img.shields.io/docker/pulls/readystack/jitsi)](https://hub.docker.com/r/readystack/jitsi) [![Grade at release](https://img.shields.io/badge/grade%20at%20release-A%20%2894%25%29-2ea44f)](https://readystack.dev/products/jitsi) [![Signed: cosign](https://img.shields.io/badge/signed-cosign-2ea44f)](https://readystack.dev/keys/cosign.pub) ![SBOM: SPDX](https://img.shields.io/badge/SBOM-SPDX-2ea44f) ![Provenance: SLSA v1](https://img.shields.io/badge/provenance-SLSA%20v1-2ea44f) ![Offline rebuild: verified](https://img.shields.io/badge/offline%20rebuild-verified-2ea44f)
+[![Docker Hub](https://img.shields.io/badge/Docker%20Hub-readystack%2Fjitsi-2496ED?logo=docker&logoColor=white)](https://hub.docker.com/r/readystack/jitsi) [![Docker pulls](https://img.shields.io/docker/pulls/readystack/jitsi)](https://hub.docker.com/r/readystack/jitsi)
 
 # Jitsi Meet: ReadyStack build kit
 
-The offline build kit for the Docker image `readystack/jitsi:stable-11248-CE-ubuntu24.04-r12`. It holds what the image is built from (upstream source, base images, toolchain, pinned dependencies) and the documents, so the image can be rebuilt with no network access (`docker build --network=none`).
+The offline build kit for the Docker image `readystack/jitsi:stable-11248-CE-ubuntu24.04-r13`. It holds what the image is built from (upstream source, base images, toolchain, pinned dependencies) and the documents, so the image can be rebuilt with no network access (`docker build --network=none`).
 
-- Release: [stable-11248-CE-ubuntu24.04-r12](https://github.com/readystack-dev/jitsi/releases/tag/stable-11248-CE-ubuntu24.04-r12)
-- Image: [`docker.io/readystack/jitsi:stable-11248-CE-ubuntu24.04-r12`](https://hub.docker.com/r/readystack/jitsi/tags), manifest digest `sha256:0535ebd66d1651e1129065bb650ec718bcb955dfc0f9ce822a7b602dfe37d05b`
+- Release: [stable-11248-CE-ubuntu24.04-r13](https://github.com/readystack-dev/jitsi/releases/tag/stable-11248-CE-ubuntu24.04-r13)
+- Image: [`docker.io/readystack/jitsi:stable-11248-CE-ubuntu24.04-r13`](https://hub.docker.com/r/readystack/jitsi/tags), manifest digest `sha256:a36736eb88a5ab82c21ea83a1f3ba001b256ad46db18963884af23288b6d57e0`
 - Product page: https://readystack.dev/products/jitsi
-- Source and build recipe: https://readystack.dev/products/jitsi/recipe
-- Build trail: https://readystack.dev/products/jitsi/trail/stable-11248-CE-ubuntu24.04-r12
 - Defects: this repository's Issues (defects recorded from 25 November 2026 on) and https://readystack.dev/defects.html?product=jitsi
 
 ## The image
@@ -29,23 +27,11 @@ A typical use: A school wants video lessons without sending its classes through 
 
 From the upstream project's own description: https://github.com/jitsi/jitsi-meet.
 
-## This release
-
-- Docker Scout policy grade at release: **A** (94%), graded 2026-12-16 with `docker scout policy` (CLI 1.26.0, docker-default configuration).
-  - Docker Scout counts 104 packages with copyleft licences (GPL, LGPL, MPL), all of them operating-system packages (it counts only packages whose licence it can read; the SBOM lists every component).
-- Signed with ReadyStack's release key (fingerprint `04daa92344a52dbc`): https://readystack.dev/keys/cosign.pub.
-- Runs as a non-root user (`jitsi`).
-- Attestations on the image: an SPDX SBOM and SLSA provenance v1.
-- Rebuilt from this kit with network egress blocked on 2026-12-16; the rebuilt image digest is the published one.
-- Base: Ubuntu 24.04.
-
-The current grade, measured again every day, is on https://readystack.dev/products/jitsi.
-
 Jitsi Meet is distributed under its upstream licence (Apache-2.0); the kit contains upstream's source under that licence, and each vendored component under its own.
 
 ## Download
 
-From the [stable-11248-CE-ubuntu24.04-r12 release](https://github.com/readystack-dev/jitsi/releases/tag/stable-11248-CE-ubuntu24.04-r12): `ReadyStack-jitsi-stable-11248-CE-ubuntu24.04-r12.tar.gz` (513.0 MB), SHA-256 `6291bd1c0437e878b19d6586968f509cbdd385b9476f67b6709507f8197b0535`.
+From the [stable-11248-CE-ubuntu24.04-r13 release](https://github.com/readystack-dev/jitsi/releases/tag/stable-11248-CE-ubuntu24.04-r13): `ReadyStack-jitsi-stable-11248-CE-ubuntu24.04-r13.tar.gz` (517.7 MB), SHA-256 `7112f340534ff35cb54d2f6734fb2579cf6a1baa6c66f7cd63e2c9cc3980848e`.
 
 ```sh
 sha256sum --check --ignore-missing SHA256SUMS
@@ -57,18 +43,18 @@ The rebuild statement is signed with the ReadyStack release key. Check the signa
 
 ```sh
 cosign verify-blob --key https://readystack.dev/keys/cosign.pub \
-  --bundle ReadyStack-jitsi-stable-11248-CE-ubuntu24.04-r12.rebuild.json.sigstore ReadyStack-jitsi-stable-11248-CE-ubuntu24.04-r12.rebuild.json
+  --bundle ReadyStack-jitsi-stable-11248-CE-ubuntu24.04-r13.rebuild.json.sigstore ReadyStack-jitsi-stable-11248-CE-ubuntu24.04-r13.rebuild.json
 ```
 
 Unpack with `-p` so file modes are kept, then follow the kit's own README.md and docs/REBUILD.md:
 
 ```sh
-tar -xpzf ReadyStack-jitsi-stable-11248-CE-ubuntu24.04-r12.tar.gz
-cd stable-11248-CE-ubuntu24.04-r12
+tar -xpzf ReadyStack-jitsi-stable-11248-CE-ubuntu24.04-r13.tar.gz
+cd stable-11248-CE-ubuntu24.04-r13
 less README.md docs/REBUILD.md
 ```
 
-The build trail (`ReadyStack-jitsi-stable-11248-CE-ubuntu24.04-r12.trail.json`, signed the same way, and its Markdown copy) records how this release was built and checked.
+The build trail (`ReadyStack-jitsi-stable-11248-CE-ubuntu24.04-r13.trail.json`, signed the same way, and its Markdown copy) records how this release was built and checked.
 
 ## This repository
 
